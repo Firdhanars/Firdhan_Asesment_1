@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+main article {
+    margin: 20px 10px;
+    padding: 10px;
+    flex-basis: 75px;
+    flex-grow: 1;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+main article p {
+    margin: 10px 0px;
+}
+
+main aside {
+    flex-basis: 23%;
+    flex-grow: 0.15;
+    width: 250px;
+}
+
+main aside .tag,
+main aside .news,
+main aside .video,
+main aside .tags {
+    margin: 20px 10px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+main aside .tag ul,
+main aside .news ol,
+main aside .tags ol {
+    margin: 5px 30px;
+}
+
+main aside h3 {
+    margin-top: 20px;
+}
+
+header {
+    background-color: #ffffff;
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+    padding-top: 30px;
+}
+
+header .left .logo {
+    color: rgb(3, 82, 3);
+}
+
+header .user {
+    font-weight: bold;
+}
+
+nav {
+    background-color: #2e7d32;
+    text-align: right;
+    height: 50px;
+}
+
+nav ul {
+    vertical-align: middle;
+}
+
+nav li {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 5px;
+}
+
+nav ul li:hover {
+    background-color: #0078aa;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    height: 50px;
+    line-height: 50px;
+    padding: 0 10px;
+}
+
+.comment {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 50px;
+}
+
+.comment form fieldset {
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+}
+
+.forminput {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+
+.from-control {
+    width: 350px;
+    height: 35px;
+    margin-bottom: 10px;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+
+.from-control:focus {
+    background-color: #0078aa;
+    outline-color: aquamarine;
+}
+
+.btn {
+    height: 40px;
+    width: 100px;
+    font-weight: bold;
+    border-radius:  5px;
+}
+
+.btn-primary {
+    background-color: #035318;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: rgb(9, 71, 3);
+}
+
+.float-end {
+    float: right;
+}
+
+footer {
+    background-color: #2e7d32;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    color: #ffffff;
+}
+
+img {
+   display: block;
+   margin: auto;
+}
